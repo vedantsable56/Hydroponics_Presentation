@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoAgriGrid Hydroponics — Investor Demo</title>
+  <meta name="description" content="AI-Powered Autonomous Hydroponics System — Investor Presentation">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Fixed Logo -->
+<div id="fixedLogo" style="position:fixed; top:16px; left:20px; z-index:9999;
+     pointer-events:none; display:flex; align-items:center; gap:10px;
+     background:rgba(10,15,30,0.7); border-radius:12px; padding:6px 14px 6px 6px;
+     backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,0.06);">
+  <img src="images/main_logo.png" alt="EcoAgriGrid Logo"
+       style="height:40px; width:auto; border-radius:6px;">
+  <span style="color:rgba(255,255,255,0.85); font-size:0.82rem; font-weight:600;
+        letter-spacing:0.03em; font-family:'Inter','Segoe UI',sans-serif;">EcoAgriGrid</span>
+</div>
+
+<!-- Progress Nav -->
+<nav class="progress-nav" id="progressNav"></nav>
+
+<!-- ═══════ SLIDE 1: HERO ═══════ -->
+<section class="slide" id="s1">
+  <div class="badge"><span class="dot"></span> LIVE SYSTEM — DEPLOYED & RUNNING</div>
+  <h1 class="hero-title fade-up">
+    The Future of Farming is<br><span class="highlight">Autonomous & AI-Powered</span>
+  </h1>
+  <p class="hero-sub fade-up">EcoAgriGrid Hydroponics — a multi-agent AI system that monitors, decides, and acts on real hardware. No human intervention needed.</p>
+  <div style="margin-top:32px" class="fade-up">
+    <a href="#s2" class="cta-btn">See How It Works ↓</a>
+  </div>
+</section>
+
+<!-- ═══════ SLIDE 2: THE PROBLEM ═══════ -->
+<section class="slide" id="s2">
+  <div class="fade-up" style="text-align:center;max-width:800px">
+    <span class="section-tag">The Problem</span>
+    <h2 class="section-title">Hydroponics Requires 24/7 Expert Precision</h2>
+    <p class="section-subtitle">A single pH drift at 2 AM can destroy an entire crop overnight. Current systems only monitor — they don't think or act.</p>
+  </div>
+  <div class="card-grid cols-4 fade-up">
+    <div class="card stat-card"><div class="stat-value">90%</div><div class="stat-label">Less Water vs Soil Farming</div></div>
+    <div class="card stat-card"><div class="stat-value">30%</div><div class="stat-label">India Hydro Market CAGR</div></div>
+    <div class="card stat-card"><div class="stat-value">24/7</div><div class="stat-label">Monitoring Required</div></div>
+    <div class="card stat-card"><div class="stat-value">₹0</div><div class="stat-label">Expert Access for Most Farmers</div></div>
+  </div>
+</section>
+
+<!-- ═══════ SLIDE 3: MARKET COMPARISON ═══════ -->
+<section class="slide" id="s3">
+  <div class="fade-up" style="max-width:1200px;width:100%">
+    <span class="section-tag">Market Analysis</span>
+    <h2 class="section-title">Where We Overpower the Competition</h2>
+    <p class="section-subtitle">India's top hydroponics companies offer great infrastructure — but none of them close the AI-to-hardware loop. We do.</p>
+    <table class="comparison-table fade-up">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Kryzen Biotech<br><small style="color:var(--text-muted)">Pune • Turnkey</small></th>
+          <th>City Greens<br><small style="color:var(--text-muted)">Gurugram • IoT Hub</small></th>
+          <th>FutureFarms<br><small style="color:var(--text-muted)">Bangalore • Commercial</small></th>
+          <th>INHYDRO<br><small style="color:var(--text-muted)">Delhi • CEA</small></th>
+          <th class="eco-col">EcoAgriGrid<br><small>🌿 Ours</small></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Real-time Sensor Monitoring</td><td class="check">✓ App-based</td><td class="check">✓ IoT-Hub</td><td class="check">✓ Dashboard</td><td class="check">✓ Sensors</td><td class="eco-col check">✓</td></tr>
+        <tr><td>Remote IoT Dashboard</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="eco-col check">✓</td></tr>
+        <tr><td>Climate Automation</td><td class="check">✓ Time-based</td><td class="check">✓ Sensor+Time</td><td class="check">✓ PLC</td><td class="partial">Basic</td><td class="eco-col check">✓ AI-driven</td></tr>
+        <tr><td>Nutrient Auto-Dosing</td><td class="partial">Manual dosing</td><td class="partial">Schedule-based</td><td class="check">✓ PLC pumps</td><td class="partial">Manual</td><td class="eco-col check">✓ AI-calculated</td></tr>
+        <tr><td>AI-Based Anomaly Detection</td><td class="partial">Price Watcher AI</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td><td class="eco-col check">✓ Multi-Agent</td></tr>
+        <tr><td>LLM-Powered Decision Engine</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td><td class="eco-col check">✓ Gemini/GPT</td></tr>
+        <tr><td>Multi-Agent AI Orchestration</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td><td class="eco-col check">✓ LangGraph</td></tr>
+        <tr><td>Conversational AI (Chatbot)</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td><td class="eco-col check">✓ HydroBot</td></tr>
+        <tr><td>Alerts & Logs (Telegram/App)</td><td class="partial">App alerts</td><td class="partial">IoT alerts</td><td class="cross">✗</td><td class="cross">✗</td><td class="eco-col check">✓ Telegram + App</td></tr>
+        <tr><td>Offline Edge Intelligence</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td><td class="eco-col check">✓ Fuzzy Logic</td></tr>
+        <tr><td>Crop-Specific Auto Thresholds</td><td class="cross">✗</td><td class="cross">✗</td><td class="partial">Manual config</td><td class="cross">✗</td><td class="eco-col check">✓ Auto-sync</td></tr>
+        <tr><td>Hardware Fault Self-Detection</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td><td class="eco-col check">✓ Pre-supervisor</td></tr>
+        <tr><td>Setup Cost (Automation only)</td><td>₹5L–25L+</td><td>₹60K–₹80K</td><td>₹5L–1Cr+</td><td>₹3L–20L+</td><td class="eco-col">₹3K–8K</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ═══════ SLIDE 4: SYSTEM ARCHITECTURE ═══════ -->
+<section class="slide" id="s4">
+  <div class="fade-up" style="text-align:center">
+    <span class="section-tag">System Architecture</span>
+    <h2 class="section-title">The Complete AI→Hardware Loop</h2>
+    <p class="section-subtitle">From sensor reading to physical pump actuation — fully autonomous in under 50ms.</p>
+  </div>
+  <div class="flow-container fade-up">
+    <div class="flow-node"><span class="icon">📡</span><span class="label">7 Sensors</span><span class="sub">pH, EC, Temp, Humidity</span></div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-node"><span class="icon">🔧</span><span class="label">ESP32 Node</span><span class="sub">Real-time telemetry</span></div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-node"><span class="icon">☁️</span><span class="label">Firebase RTDB</span><span class="sub">Live state sync</span></div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-node"><span class="icon">🧠</span><span class="label">LangGraph AI</span><span class="sub">Multi-agent orchestrator</span></div>
+  </div>
+  <div class="flow-container fade-up" style="margin-top:12px">
+    <div class="flow-node"><span class="icon">⚡</span><span class="label">Command Queue</span><span class="sub">PENDING → EXECUTED</span></div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-node"><span class="icon">🔌</span><span class="label">Actuators</span><span class="sub">Pumps, Fans, Lights</span></div>
+    <span class="flow-arrow" style="margin:0 16px">|</span>
+    <div class="flow-node"><span class="icon">📲</span><span class="label">Telegram & App</span><span class="sub">Alerts, Logs, Approve/Reject</span></div>
+  </div>
+</section>
+
+<!-- ═══════ SLIDE 5: AI AGENTS ═══════ -->
+<section class="slide" id="s5">
+  <div class="fade-up" style="text-align:center">
+    <span class="section-tag">AI Intelligence</span>
+    <h2 class="section-title">4 Specialist AI Agents + Zero-Cost Routing</h2>
+    <p class="section-subtitle">The supervisor routes using pure Python logic — zero LLM tokens. AI only fires when it needs to act.</p>
+  </div>
+  <div class="card-grid cols-4 fade-up">
+    <div class="card agent-card climate">
+      <span class="card-icon">🌡️</span>
+      <h3>Climate Agent</h3>
+      <p>Controls exhaust fan, humidifier, and grow lights based on air temperature & humidity violations.</p>
+    </div>
+    <div class="card agent-card ph">
+      <span class="card-icon">⚗️</span>
+      <h3>pH / Nutrient Agent</h3>
+      <p>Manages acid pump, nutrient dosing, and dilution. Conservative 3–5s micro-doses with cooldowns.</p>
+    </div>
+    <div class="card agent-card safety">
+      <span class="card-icon">🛡️</span>
+      <h3>Safety Agent</h3>
+      <p>Emergency shutdown, critical temp protection, hardware fault detection. Overrides all other agents.</p>
+    </div>
+    <div class="card agent-card chat">
+      <span class="card-icon">💬</span>
+      <h3>HydroBot Chat</h3>
+      <p>Conversational AI assistant. Ask status, trigger diagnostics, get crop advice — in 3 languages.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ SLIDE 6: KEY DIFFERENTIATORS ═══════ -->
+<section class="slide" id="s6">
+  <div class="two-col fade-up">
+    <div class="content">
+      <span class="section-tag">Why We're Different</span>
+      <h2 class="section-title">Not a Dashboard.<br>A Digital Farm Manager.</h2>
+      <ul class="feature-list">
+        <li><span class="icon">🔁</span><span><strong>Closed-Loop Control:</strong> AI reads sensors → makes decisions → executes hardware commands → verifies outcome. No human needed.</span></li>
+        <li><span class="icon">💰</span><span><strong>Zero-Cost Routing:</strong> Supervisor is pure Python. LLM only called for violations. Saves 80%+ on API costs vs always-on AI.</span></li>
+        <li><span class="icon">📱</span><span><strong>3 Control Modes:</strong> AUTO (full autonomy), SEMI-AUTO (Telegram approve/reject cards), ADVISORY (suggestions only).</span></li>
+        <li><span class="icon">🔌</span><span><strong>Offline Resilience:</strong> ESP32 edge controller with fuzzy logic takes over when WiFi drops. No crop loss during outages.</span></li>
+        <li><span class="icon">🌱</span><span><strong>Crop-Aware Thresholds:</strong> Select your crop → system auto-loads optimal pH, EC, temp ranges from built-in profiles.</span></li>
+        <li><span class="icon">🛡️</span><span><strong>Hardware Fault Layer:</strong> Detects disconnected sensors → halts dependent pumps automatically → prevents blind dosing.</span></li>
+      </ul>
+    </div>
+    <div>
+      <img src="images/comparison_infographic.png" alt="Traditional vs AI Hydroponics" style="width:100%;border-radius:16px;border:1px solid var(--border);box-shadow:0 20px 60px rgba(0,0,0,0.4)">
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ SLIDE 7: SAFETY SYSTEM ═══════ -->
+<section class="slide" id="s7">
+  <div class="fade-up" style="text-align:center">
+    <span class="section-tag">Safety First</span>
+    <h2 class="section-title">8-Layer Safety Architecture</h2>
+    <p class="section-subtitle">Industrial-grade protection on a ₹3,000 hardware platform.</p>
+  </div>
+  <div class="card-grid cols-4 fade-up">
+    <div class="card"><span class="card-icon">🚨</span><h3>Emergency Lock</h3><p>Cloud-triggered instant shutdown. All pumps stop within one safety poll cycle (5s).</p></div>
+    <div class="card"><span class="card-icon">🌡️</span><h3>Critical Temp Guard</h3><p>Air >45°C or Water >35°C auto-triggers emergency cooling + full system halt.</p></div>
+    <div class="card"><span class="card-icon">💧</span><h3>Tank Level Check</h3><p>Low water level prevents all dosing pumps from running dry. Hardware protected.</p></div>
+    <div class="card"><span class="card-icon">⏱️</span><h3>Dose Limiting</h3><p>Max 1000ml/day dosing cap. Per-device 60s cooldown. No over-dosing possible.</p></div>
+    <div class="card"><span class="card-icon">🔧</span><h3>HW Fault Detection</h3><p>Pre-supervisor layer detects offline sensors → halts dependent actuators automatically.</p></div>
+    <div class="card"><span class="card-icon">🐕</span><h3>Watchdog Timer</h3><p>120s hardware watchdog. If main loop hangs → ESP32 auto-reboots. Zero manual recovery.</p></div>
+    <div class="card"><span class="card-icon">⚡</span><h3>Power Recovery</h3><p>On boot, force-stops last running device. Prevents uncontrolled pump runaway after power cuts.</p></div>
+    <div class="card"><span class="card-icon">📡</span><h3>WiFi Dropout</h3><p>No WiFi >5 min → force-stop all dosing. Edge controller takes over with safe fuzzy logic.</p></div>
+  </div>
+</section>
+
+<!-- ═══════ SLIDE 8: BUSINESS MODEL ═══════ -->
+<section class="slide" id="s8">
+  <div class="fade-up" style="text-align:center">
+    <span class="section-tag">Business Model</span>
+    <h2 class="section-title">Revenue Streams & Unit Economics</h2>
+  </div>
+  <div class="card-grid cols-3 fade-up">
+    <div class="card">
+      <span class="card-icon">📦</span>
+      <h3>Hardware Kit Sales</h3>
+      <p><strong>₹3,000 – ₹8,000</strong> per node. ESP32 + sensors + relay board + enclosure. 60%+ margin at scale.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">☁️</span>
+      <h3>SaaS Monitoring</h3>
+      <p><strong>₹500 – ₹2,000/month</strong> per farm. AI agent loop, cloud dashboard, Telegram alerts, chat support.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🏢</span>
+      <h3>Enterprise Licensing</h3>
+      <p>White-label for commercial farms, agri-universities, government extension programs. Custom crop profiles.</p>
+    </div>
+  </div>
+  <div class="card-grid cols-4 fade-up" style="margin-top:24px">
+    <div class="card stat-card"><div class="stat-value">₹3K</div><div class="stat-label">Hardware Cost / Node</div></div>
+    <div class="card stat-card"><div class="stat-value">50ms</div><div class="stat-label">Command Execution Latency</div></div>
+    <div class="card stat-card"><div class="stat-value">80%</div><div class="stat-label">LLM Cost Savings vs Always-On</div></div>
+    <div class="card stat-card"><div class="stat-value">7</div><div class="stat-label">Crop Profiles Built-in</div></div>
+  </div>
+</section>
+
+<!-- ═══════ SLIDE 9: TECH STACK ═══════ -->
+<section class="slide" id="s9">
+  <div class="fade-up" style="text-align:center">
+    <span class="section-tag">Technology Stack</span>
+    <h2 class="section-title">Production-Grade, Not a Prototype</h2>
+  </div>
+  <div class="card-grid cols-3 fade-up">
+    <div class="card"><span class="card-icon">🔧</span><h3>Hardware Layer</h3><p>ESP32 (PlatformIO/C++), Dallas DS18B20, DHT22, TDS/EC, pH analog, active-low relays, LittleFS offline buffer.</p></div>
+    <div class="card"><span class="card-icon">🧠</span><h3>AI Layer</h3><p>LangGraph StateGraph, LangChain AgentExecutor, Gemini/GPT-4o LLM, ChromaDB vector store, OpenAI Embeddings.</p></div>
+    <div class="card"><span class="card-icon">☁️</span><h3>Cloud Layer</h3><p>Firebase RTDB (Asia-SE), Firebase Hosting, Azure Container Apps, Docker, Gunicorn, Flask REST API.</p></div>
+    <div class="card"><span class="card-icon">📱</span><h3>Frontend</h3><p>Single-page application, real-time Firebase listeners, responsive dashboard with live gauges and charts.</p></div>
+    <div class="card"><span class="card-icon">📲</span><h3>Notifications</h3><p>Telegram Bot API with webhook. Inline approve/reject buttons. Bidirectional sync with web dashboard.</p></div>
+    <div class="card"><span class="card-icon">🌐</span><h3>Multilingual</h3><p>Full i18n: English, Hindi, Marathi. AI responses localized. Voice input for farmers who can't type.</p></div>
+  </div>
+</section>
+
+<!-- ═══════ SLIDE 10: CLOSING ═══════ -->
+<section class="slide" id="s10">
+  <div class="fade-up" style="text-align:center;max-width:800px">
+    <span class="section-tag">The Vision</span>
+    <h2 class="hero-title" style="margin-bottom:24px">
+      Every Farm Deserves an<br><span class="highlight">AI Expert That Never Sleeps</span>
+    </h2>
+    <p class="section-subtitle" style="margin-bottom:36px">
+      EcoAgriGrid is live. The frontend is on Firebase. The backend runs on Azure. 
+      The ESP32 is connected to real sensors and pumps. This is not a concept — it's a working, deployed, autonomous farming system.
+    </p>
+    <a href="https://ecoagrigrid.web.app" target="_blank" class="cta-btn">
+      🌐 Try Live Demo — ecoagrigrid.web.app
+    </a>
+    <div style="margin-top:48px;color:var(--text-muted);font-size:0.85rem">
+      <p>Built by Team EcoAgriGrid</p>
+      <p style="margin-top:8px">Contact: ecoagrigrid@gmail.com</p>
+    </div>
+  </div>
+</section>
+
+<script>
+/* ── Intersection Observer for fade-in animations ── */
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.15 });
+document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+
+/* ── Progress Nav Dots ── */
+const slides = document.querySelectorAll('.slide');
+const nav = document.getElementById('progressNav');
+slides.forEach((s, i) => {
+  const dot = document.createElement('button');
+  dot.className = 'progress-dot';
+  dot.title = `Slide ${i + 1}`;
+  dot.onclick = () => s.scrollIntoView({ behavior: 'smooth' });
+  nav.appendChild(dot);
+});
+
+const dots = document.querySelectorAll('.progress-dot');
+const slideObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const idx = [...slides].indexOf(e.target);
+      dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+    }
+  });
+}, { threshold: 0.5 });
+slides.forEach(s => slideObs.observe(s));
+</script>
+</body>
+</html>
